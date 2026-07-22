@@ -64,7 +64,7 @@ const Cart = () => {
 
 
         const options = {
-            key: "rzp_test_ShNSkpxt3emQVJ",
+            key: import.meta.env.VITE_RAZORPAY_KEY,
             amount: order.amount, // Amount in paise
             currency: order.currency,
             name: "Snitch",
