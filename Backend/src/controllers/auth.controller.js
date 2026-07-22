@@ -1,5 +1,5 @@
 import userModel from "../models/user.model.js";
-import { sendTokenResponse } from "../utils/sendTokenResponse.js";
+import { sendTokenResponse } from "../utils/sendTokenResponse.util.js";
 import { config } from "../config/config.js";
 
 export const register = async (req, res) => {
