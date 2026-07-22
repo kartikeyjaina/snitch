@@ -51,6 +51,7 @@ export const login = async (req, res) => {
 };
 
 export const googleCallback = async (req, res) => {
+     console.log("Reached googleCallback");
   const { id, displayName, emails, photos } = req.user;
   const email = emails[0].value;
   const profilePic = photos[0].value;
@@ -68,7 +69,7 @@ export const googleCallback = async (req, res) => {
   }
 
   const token = createToken(user);
-
+  console.log("Token created:", token);
   res.cookie("token", token, {
     httpOnly: true,
     secure: true,
